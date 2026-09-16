@@ -5,7 +5,8 @@ import { error } from '@sveltejs/kit';
 const DB = {
   timetable: { title:'Timetable Helper', body:'나만의 시간표를 정리하는 도구입니다.' },
   gallery:   { title:'Image Gallery',    body:'미니 갤러리 예시입니다.' },
-  memo:      { title:'Memo Pad',         body:'브라우저 로컬에 메모를 저장/복원합니다.' }
+  memo:      { title:'Memo Pad',         body:'브라우저 로컬에 메모를 저장/복원합니다.' },
+  assignment:{title:'Pwd-week2 assignment',body:'SvelteKit을 이용한 웹사이트 제작과 Vercel 배포를 연습합니다.'},
 };
 
 export function load({ params }) {
